@@ -1,3 +1,5 @@
+![BM English Speaking Institute Pvt. Ltd. - 7 centres across Mumbai](bm-english-speaking-institute-banner.png)
+
 # BM English Speaking Institute Pvt. Ltd.
 
 Spoken English classes in Mumbai for students, job seekers, homemakers and working professionals. Learn to speak English fluently and confidently.
